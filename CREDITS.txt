@@ -7,10 +7,6 @@ LDraw.org Official Parts Library. Copyright the respective LDraw contributors
 listed below. The source files used here identify their license as Creative
 Commons Attribution 4.0 International (CC BY 4.0).
 License and terms: https://creativecommons.org/licenses/by/4.0/
-The exception is parts/43712.dat (tail wedge, Guy Vivan), which specifies
-CC BY 2.0 and CC BY 4.0. Per CAreadme.txt the pre-2023-03-05 history is
-under CC BY 2.0 and later changes under CC BY 4.0.
-https://creativecommons.org/licenses/by/2.0/
 Library: https://library.ldraw.org/
 Source for each indexed work: https://library.ldraw.org/library/official/
 followed by the path in column one (e.g. parts/3001.dat or p/stud.dat).
@@ -56,12 +52,10 @@ p/2-4chrd.dat | Chord 0.5 | Philippe Hurbain [Philo] | history: [PTadmin]
 p/2-4cylc.dat | Cylinder Closed 0.5 | Alex Taylor [anathema] | history: [PTadmin]
 p/2-4cyli.dat | Cylinder 0.5 | James Jessiman | history: [PTadmin], [nielsk], [sbliss]
 p/2-4cylo.dat | Cylinder Open 0.5 | Max Martin Richter [MMR1988] | history: [PTadmin]
-p/2-4cyls.dat | Cylinder Sloped 0.5 | James Jessiman | history: [OrionP], [PTadmin], [Philo]
 p/2-4disc.dat | Disc 0.5 | James Jessiman | history: [PTadmin], [sbliss]
 p/2-4edge.dat | Circle 0.5 | James Jessiman | history: [PTadmin], [Steffen]
 p/2-4ering.dat | Adapter Ring Triangles to Normal 0.5 | Damien Roux [Darats] | history: [PTadmin]
 p/2-4ndis.dat | Disc Negative 0.5 | James Jessiman | history: [PTadmin], [Philo], [sbliss]
-p/2-4ring3.dat | Ring  3 x 0.5 | James Jessiman | history: [PTadmin], [Philo], [cavehop]
 p/2-8sphe.dat | Sphere 0.25 | James Jessiman | history: [PTadmin], [izanette]
 p/3-16chrd.dat | Chord 0.1875 | Niels Karsdorp [nielsk] | history: [PTadmin]
 p/3-16cyli.dat | Cylinder 0.1875 | Mark Kennedy [mkennedy] | history: [PTadmin], [nielsk]
@@ -171,36 +165,41 @@ p/stud4.dat | Stud Tube Open | James Jessiman | history: [PTadmin], [cwdee], [sb
 p/stud4a.dat | Stud Tube Open without Base Edges | James Jessiman | history: [PTadmin], [cwdee], [sbliss]
 p/stud4f4s.dat | Stud Tube Open with  4 Fillets Standard | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [MagFors], [OrionP], [PTadmin]
 p/stug-1x2.dat | Stud Group  1 x  2 | Steffen [Steffen] | history: [PTadmin]
+p/stug-1x6.dat | Stud Group  1 x  6 | Steffen [Steffen] | history: [PTadmin]
+p/stug-1x8.dat | Stud Group  1 x  8 | Steffen [Steffen] | history: [PTadmin]
 p/stug-2x1.dat | Stud Group  2 x  1 | Magnus Forsberg [MagFors] | history: [PTadmin]
 p/stug-2x2.dat | Stud Group  2 x  2 | Steffen [Steffen] | history: [PTadmin], [Philo]
 p/stug-4x1.dat | Stud Group  4 x  1 | Magnus Forsberg [MagFors] | history: [PTadmin]
 p/stug-4x4.dat | Stud Group  4 x  4 | Tore Eriksson [Tore_Eriksson] | history: [PTadmin], [Steffen]
 p/stug10-2x2.dat | Stud Group Truncated Laterally Curved 40D for Round 2 x 2 Parts | Magnus Forsberg [MagFors] | history: [PTadmin]
 p/stug2-2x2.dat | Stud Open Group  2 x  2 | Steffen [Steffen] | history: [PTadmin], [Philo]
+p/stug3-1x5.dat | Stud Tube Solid Group  1 x  5 | Steffen [Steffen] | history: [PTadmin]
+p/stug3-1x7.dat | Stud Tube Solid Group  1 x  7 | Steffen [Steffen] | history: [PTadmin]
 p/stug4-1x5.dat | Stud Tube Open Group  1 x  5 | Steffen [Steffen] | history: [PTadmin]
 p/t16o1429.dat | Torus Outside  1 x 0.1429 x 0.0625 | Magnus Forsberg [MagFors] | history: [MMR1988], [PTadmin]
-p/tri3a4.dat | Triangular Prism with 3 Adjacent Faces without 4 Edges | Magnus Forsberg [MagFors] | history: [PTadmin]
 parts/11211.dat | Brick  1 x  2 with Two Studs on One Side | Magnus Forsberg [MagFors] | history: [PTadmin]
 parts/14769p0k.dat | Tile  2 x  2 Round with Eye with Metallic Light Blue Iris and Black Pupil Pattern | Philippe Hurbain [Philo] | history: [OrionP], [PTadmin]
 parts/15070.dat | Plate  1 x  1 with Tooth Perpendicular | Magnus Forsberg [MagFors] | history: [PTadmin]
-parts/1762.dat | Slope Brick 31  2 x  2 Double, Curved | Gerald Lasser [GeraldLasser] | history: [OrionP]
 parts/22885.dat | Brick  1 x  2 x  1.667 with Studs on 1 Side | Owen Burgoyne [C3POwen] | history: [PTadmin]
 parts/2356.dat | Brick  4 x  6 | James Jessiman | history: [OrionP], [PTadmin], [theJudeAbides]
+parts/3001.dat | Brick  2 x  4 | James Jessiman | history: [OrionP], [PTadmin], [Steffen], {Kyle J. Mcdonald}
 parts/3002.dat | Brick  2 x  3 | James Jessiman | history: [OrionP], [PTadmin], [Steffen], {Kyle J. Mcdonald}
 parts/3020.dat | Plate  2 x  4 | James Jessiman | history: [OrionP], [PTadmin], {Kyle J. Mcdonald}
 parts/3031.dat | Plate  4 x  4 | James Jessiman | history: [OrionP], [PTadmin], {Kyle J. Mcdonald}
 parts/3032.dat | Plate  4 x  6 | James Jessiman | history: [OrionP], [PTadmin], {Kyle J. Mcdonald}
 parts/3035.dat | Plate  4 x  8 | James Jessiman | history: [OrionP], [PTadmin], [guyvivan]
-parts/3037.dat | Slope Brick 45  2 x  4 | James Jessiman | history: [OrionP], [PTadmin], [izanette]
 parts/3069b.dat | Tile  1 x  2 with Groove | Santeri Piippo [arezey] | history: [PTadmin]
 parts/33176.dat | Sphere  1.4 x  1.4 with Stud Attachment | Michael Heidemann [mikeheide] | history: [PTadmin], [mikeheide], {LEGO Digital Designer}
+parts/3460.dat | Plate  1 x  8 | James Jessiman | history: [OrionP], [PTadmin], [Sirio], [guyvivan]
 parts/35464.dat | Slope Brick 45  1 x  1 Double | Philippe Hurbain [Philo] | history: [PTadmin]
+parts/3666.dat | Plate  1 x  6 | James Jessiman | history: [OrionP], [PTadmin], [Sirio], [guyvivan]
 parts/37352.dat | Brick  1 x  2 with Curved Top | Magnus Forsberg [MagFors] | history: [OrionP], [PTadmin], [Philo]
 parts/3766.dat | Plate  4 x  6 with Rounded Ends | Philippe Hurbain [Philo] | history: [OrionP]
+parts/3795.dat | Plate  2 x  6 | James Jessiman | history: [OrionP], [PTadmin], [Steffen]
 parts/3937.dat | Hinge  1 x  2 Base | James Jessiman | history: [MagFors], [PTadmin], [jriley], [mkennedy]
 parts/3942c.dat | Cone  2 x  2 x  2 with Hollow Stud Open | Michael Heidemann [mikeheide] | history: [OrionP], [PTadmin]
 parts/3943b.dat | Cone  4 x  4 x  2 with Axlehole | James Jessiman | history: [GeraldLasser], [MagFors], [PTadmin], [westrate]
-parts/43712.dat | Wedge  6 x  4 Triple Curved | Guy Vivan [guyvivan] | history: [PTadmin], [guyvivan]
+parts/54200.dat | Slope Brick 31  1 x  1 x  0.667 | Orion Pobursky [OrionP] | history: [Jaco], [OrionP], [PTadmin], [Philo], [cwdee], [roland]
 parts/5854.dat | Brick  2 x  2 x  1 with Curved Top | Gerald Lasser [GeraldLasser] | history: [GeraldLasser], [OrionP]
 parts/6134.dat | Hinge  2 x  2 Top | Chris Böhnke [KnightOfTarenta] | history: [KnightOfTarenta], [OrionP], [PTadmin], [guyvivan]
 parts/7126.dat | Brick  1 x  1 with Curved Top | Gerald Lasser [GeraldLasser] | history: [OrionP]
@@ -209,14 +208,16 @@ parts/87081.dat | Brick  4 x  4 Round with Pinhole and Snapstud | Magnus Forsber
 parts/93604.dat | Slope Brick Curved  3 x  4 x  0.667 Rounded | Magnus Forsberg [MagFors] | history: [PTadmin]
 parts/s/14769s01.dat | ~Tile  2 x  2 Round with Round Underside Stud without Top Face | Max Martin Richter [MMR1988] | history: [PTadmin]
 parts/s/15535s02.dat | ~Tile  2 x  2 Round with Hole - 1/4 | Max Martin Richter [MMR1988] | history: [OrionP], [PTadmin]
-parts/s/1762s01.dat | ~Slope Brick 31  2 x  2 Double, Curved - Half | Gerald Lasser [GeraldLasser] | history: [OrionP]
+parts/s/3001s01.dat | ~Brick  2 x  4 without Front and Back Faces | James Jessiman | history: [PTadmin], [westrate], {unknown}
 parts/s/3002s01.dat | ~Brick  2 x  3 without Front Face | James Jessiman | history: [PTadmin], [Steffen], {unknown}
-parts/s/3037s01.dat | ~Slope Brick 45  2 x  4 Without Front Face | Orion Pobursky [OrionP] | history: [PTadmin]
 parts/s/3069bs01.dat | ~Tile  1 x  2 with Groove without Top Face | Santeri Piippo [arezey] | history: [PTadmin]
+parts/s/3460s01.dat | ~Plate  1 x  8 without Front Face | Massimo Maso [Sirio] | history: [OrionP]
+parts/s/3666s01.dat | ~Plate  1 x  6 without Front Face | Massimo Maso [Sirio] | history: [OrionP]
 parts/s/37352s01.dat | ~Brick  1 x  2 with Curved Top without Understud without Face | Philippe Hurbain [Philo] | history: [OrionP], [Philo]
 parts/s/3766s01.dat | ~Plate Rounded Corner Half | Philippe Hurbain [Philo] | history: [OrionP]
 parts/s/3938s01.dat | ~Hinge  1 x  2 Top - Hinge Half | Chris Böhnke [KnightOfTarenta] | history: [KnightOfTarenta], [OrionP]
 parts/s/3943s01.dat | ~Cone  4 x  4 x  2 - Inside Quarter | Magnus Forsberg [MagFors] | history: [OrionP], [PTadmin]
+parts/s/54200s01.dat | ~Slope Brick 31  1 x  1 x  0.667 without Sloped Face | Orion Pobursky [OrionP] | history: [PTadmin]
 parts/s/5854s01.dat | ~Brick  2 x  2 x  1 with Curved Top without Patternable Surfaces | Gerald Lasser [GeraldLasser] | history: [OrionP]
 parts/s/5854s02.dat | ~Brick  2 x  2 x  1 with Curved Top - Curved Cavity | Gerald Lasser [GeraldLasser] | history: [OrionP]
 parts/s/5854s03.dat | ~Brick  2 x  2 x  1 with Curved Top - Understud with Fillet | Gerald Lasser [GeraldLasser] | history: [OrionP]
