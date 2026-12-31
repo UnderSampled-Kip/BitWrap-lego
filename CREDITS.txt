@@ -1,196 +1,229 @@
-SKIPPER  /  BITWRAP FORTY
-Original model for Michael, designed in brick CAD by Astra.
-Part geometry and prints: LDraw.org contributors listed below.
-Official LDraw Parts Library: https://library.ldraw.org/library/updates/complete.zip
-Source archive SHA-256: ea08ea22ee337f6a6f4175e79c739fea64d68f971e8802dae465e20d626837df
-Offline source/library.zip SHA-256: 133a475dcfccbf60c59f741e6132395070c7b39bf592aecf15f3da9e7b1be79d
-All selected DATs: Creative Commons Attribution 4.0 International.
-https://creativecommons.org/licenses/by/4.0/  |  https://www.ldraw.org/
-Original headers, contributor histories, CAreadme and licence texts retained in the offline subset.
-Changes: composed type-1 references, resolved BFC faces, triangulated, converted units and basis,
-indexed geometry, smoothed normals and assigned display colours. Omitted edge lines. No part meshes fused.
-LEGO is a trademark of the LEGO Group. No endorsement or affiliation.
+MINI PIP • Forty for Michael
+Original BitWrap brick composition for Michael’s 40th, designed with Hermes Agent.
+No existing model or building instructions were imported.
 
-40 PLACEMENTS / 25 DESIGNS / 178 DAT FILES
+The individual brick, print, subpart and primitive geometry is adapted from the
+LDraw.org Official Parts Library. Copyright the respective LDraw contributors
+listed below. The source files used here identify their license as Creative
+Commons Attribution 4.0 International (CC BY 4.0).
+License and terms: https://creativecommons.org/licenses/by/4.0/
+The exception is parts/43712.dat (tail wedge, Guy Vivan), which specifies
+CC BY 2.0 and CC BY 4.0. Per CAreadme.txt the pre-2023-03-05 history is
+under CC BY 2.0 and later changes under CC BY 4.0.
+https://creativecommons.org/licenses/by/2.0/
+Library: https://library.ldraw.org/
+Source for each indexed work: https://library.ldraw.org/library/official/
+followed by the path in column one (e.g. parts/3001.dat or p/stud.dat).
+Snapshot: https://library.ldraw.org/library/updates/complete.zip
+Archive SHA-256: ea08ea22ee337f6a6f4175e79c739fea64d68f971e8802dae465e20d626837df
 
-ldraw/p/1-16chrd.dat | Chord 0.0625 | Philippe Hurbain [Philo] | history: PTadmin
-ldraw/p/1-16cyli.dat | Cylinder 0.0625 | Marc Klein [marckl] | history: PTadmin, nielsk
-ldraw/p/1-16edge.dat | Circle 0.0625 | Marc Klein [marckl] | history: PTadmin, Steffen
-ldraw/p/1-16tndis.dat | Disc Negative Truncated 0.0625 | Massimo Maso [Sirio] | history: PTadmin
-ldraw/p/1-4chrd.dat | Chord 0.25 | Max Martin Richter [MMR1988] | history: PTadmin, MMR1988, OrionP
-ldraw/p/1-4cyli.dat | Cylinder 0.25 | James Jessiman | history: sbliss, PTadmin, Philo
-ldraw/p/1-4cyls.dat | Cylinder Sloped 0.25 | James Jessiman | history: PTadmin, sbliss, Philo
-ldraw/p/1-4cyls2.dat | Cylinder Sloped 0.25 Convex | Chris Dee [cwdee] | history: PTadmin, sbliss, Philo
-ldraw/p/1-4disc.dat | Disc 0.25 | James Jessiman | history: sbliss, PTadmin
-ldraw/p/1-4edge.dat | Circle 0.25 | James Jessiman | history: PTadmin, Steffen
-ldraw/p/1-4ering.dat | Adapter Ring Triangles to Normal 0.25 | Steffen [Steffen] | history: PTadmin
-ldraw/p/1-4ndis.dat | Disc Negative 0.25 | James Jessiman | history: sbliss, PTadmin, Philo
-ldraw/p/1-4tang.dat | Disc Negative Tangent 0.25 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/1-8chrd.dat | Chord 0.125 | Orion Pobursky [OrionP] | history: PTadmin, OrionP
-ldraw/p/1-8cyli.dat | Cylinder 0.125 | James Jessiman | history: PTadmin, nielsk
-ldraw/p/1-8cylo.dat | Cylinder Open 0.125 | Tim Gould [timgould] | history: PTadmin
-ldraw/p/1-8edge.dat | Circle 0.125 | James Jessiman | history: PTadmin, Steffen
-ldraw/p/1-8ring18.dat | Ring 18 x 0.125 | Willy Tschager [Holly-Wood] | history: pneaster, PTadmin, Philo, Holly-Wood, OrionP
-ldraw/p/1-8ring19.dat | Ring 19 x 0.125 | Willy Tschager [Holly-Wood] | history: pneaster, PTadmin, Philo, Holly-Wood, OrionP
-ldraw/p/1-8ring3.dat | Ring  3 x 0.125 | Paul Easter [pneaster] | history: PTadmin, Philo
-ldraw/p/1-8ring6.dat | Ring  6 x 0.125 | Paul Easter [pneaster] | history: PTadmin, Philo
-ldraw/p/1-8ring8.dat | Ring  8 x 0.125 | Paul Easter [pneaster] | history: PTadmin, Philo
-ldraw/p/1-8sphe.dat | Sphere 0.125 | James Jessiman | history: PTadmin, hafhead, MagFors, tcobbs
-ldraw/p/2-4chrd.dat | Chord 0.5 | Philippe Hurbain [Philo] | history: PTadmin
-ldraw/p/2-4cyli.dat | Cylinder 0.5 | James Jessiman | history: sbliss, PTadmin, nielsk
-ldraw/p/2-4cylo.dat | Cylinder Open 0.5 | Max Martin Richter [MMR1988] | history: PTadmin
-ldraw/p/2-4cyls.dat | Cylinder Sloped 0.5 | James Jessiman | history: PTadmin, OrionP, Philo
-ldraw/p/2-4disc.dat | Disc 0.5 | James Jessiman | history: PTadmin, sbliss
-ldraw/p/2-4edge.dat | Circle 0.5 | James Jessiman | history: PTadmin, Steffen
-ldraw/p/2-4ering.dat | Adapter Ring Triangles to Normal 0.5 | Damien Roux [Darats] | history: PTadmin
-ldraw/p/2-4ndis.dat | Disc Negative 0.5 | James Jessiman | history: sbliss, PTadmin, Philo
-ldraw/p/2-4ring2.dat | Ring  2 x 0.5 | Chris Dee [cwdee] | history: PTadmin, Philo
-ldraw/p/2-4ring3.dat | Ring  3 x 0.5 | James Jessiman | history: PTadmin, cavehop, Philo
-ldraw/p/2-4ring4.dat | Ring  4 x 0.5 | Paul Easter [pneaster] | history: PTadmin, pneaster, Philo
-ldraw/p/2-4ring9.dat | Ring  9 x 0.5 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/2-8sphe.dat | Sphere 0.25 | James Jessiman | history: izanette, PTadmin
-ldraw/p/3-16chrd.dat | Chord 0.1875 | Niels Karsdorp [nielsk] | history: PTadmin
-ldraw/p/3-16cyli.dat | Cylinder 0.1875 | Mark Kennedy [mkennedy] | history: PTadmin, nielsk
-ldraw/p/3-16cylo.dat | Cylinder Open 0.1875 | J.C. Tchang [tchang] | history: PTadmin
-ldraw/p/3-16edge.dat | Circle 0.1875 | Donald Sutter [technog] | history: PTadmin, Steffen
-ldraw/p/3-16ering.dat | Adapter Ring Triangles to Normal 0.375 | Gerald Lasser [GeraldLasser] | history: PTadmin
-ldraw/p/3-16ring3.dat | Ring  3 x 0.1875 | Philippe Hurbain [Philo] | history: PTadmin, OrionP
-ldraw/p/3-16tang.dat | Disc Negative Tangent 0.1875 | Massimo Maso [Sirio] | history: PTadmin
-ldraw/p/3-4ring3.dat | Ring  3 x 0.75 | Willy Tschager [Holly-Wood] | history: pneaster, PTadmin, Philo, Holly-Wood, OrionP
-ldraw/p/4-4con4.dat | Cone  4 x 1.0 | Willy Tschager [Holly-Wood] | history: PTadmin, Philo, Holly-Wood, OrionP
-ldraw/p/4-4con9.dat | Cone  9 x 1.0 | Willy Tschager [Holly-Wood] | history: PTadmin, Philo, Holly-Wood, OrionP
-ldraw/p/4-4cyli.dat | Cylinder 1.0 | James Jessiman | history: PTadmin, sbliss, guyvivan
-ldraw/p/4-4cylo.dat | Cylinder Open 1.0 | Mark Kennedy [mkennedy] | history: PTadmin
-ldraw/p/4-4disc.dat | Disc 1.0 | James Jessiman | history: PTadmin, sbliss
-ldraw/p/4-4edge.dat | Circle 1.0 | James Jessiman | history: PTadmin, Steffen
-ldraw/p/4-4ndis.dat | Disc Negative 1.0 | James Jessiman | history: sbliss, PTadmin, Philo
-ldraw/p/4-4ring2.dat | Ring  2 x 1.0 | James Jessiman | history: PTadmin, hafhead, cwdee
-ldraw/p/4-4ring3.dat | Ring  3 x 1.0 | James Jessiman | history: PTadmin, hafhead, cwdee
-ldraw/p/4-4ring5.dat | Ring  5 x 1.0 | Mark Kennedy [mkennedy] | history: pneaster, PTadmin, Philo, MagFors, OrionP
-ldraw/p/4-4ring7.dat | Ring  7 x 1.0 | James Jessiman | history: PTadmin, hafhead, cwdee
-ldraw/p/4-8sphe.dat | Sphere 0.5 | James Jessiman | history: izanette, PTadmin
-ldraw/p/48/1-12chrd.dat | Hi-Res Chord 0.0833 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/48/1-12cyli.dat | Hi-Res Cylinder 0.0833 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/48/1-12cylo.dat | Hi-Res Cylinder Open 0.0833 | Max Martin Richter [MMR1988] | history: PTadmin
-ldraw/p/48/1-12edge.dat | Hi-Res Circle 0.0833 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/48/1-48chrd.dat | Hi-Res Chord 0.0208 | N. W. Perry [Plastikean] | history: OrionP
-ldraw/p/48/1-48edge.dat | Hi-Res Circle 0.02083 | Alex Taylor [anathema] | history: PTadmin
-ldraw/p/48/1-48ring9.dat | Hi-Res Ring  9 x 0.0208 | Alex Taylor [anathema] | history: PTadmin, OrionP
-ldraw/p/48/1-4cyli.dat | Hi-Res Cylinder 0.25 | Magnus Forsberg [MagFors] | history: PTadmin, hafhead, guyvivan, MagFors, OrionP
-ldraw/p/48/1-4edge.dat | Hi-Res Circle 0.25 | Magnus Forsberg [MagFors] | history: PTadmin, MagFors, mikeheide, OrionP
-ldraw/p/48/1-6cyli.dat | Hi-Res Cylinder 0.1667 | Mark Kennedy [mkennedy] | history: PTadmin, Philo, MagFors
-ldraw/p/48/1-6cylo.dat | Hi-Res Cylinder Open 0.1667 | Max Martin Richter [MMR1988] | history: PTadmin
-ldraw/p/48/1-6edge.dat | Hi-Res Circle 0.1667 | Mark Kennedy [mkennedy] | history: PTadmin, MagFors
-ldraw/p/48/1-6ring29.dat | Hi-Res Ring 29 x 0.1667 | Max Martin Richter [MMR1988] | history: PTadmin
-ldraw/p/48/1-6ring39.dat | Hi-Res Ring 39 x 0.1667 | Max Martin Richter [MMR1988] | history: PTadmin
-ldraw/p/48/1-8chrd.dat | Hi-Res Chord 0.125 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/48/1-8cyli.dat | Hi-Res Cylinder 0.125 | Steve Bliss [sbliss] | history: PTadmin, sbliss
-ldraw/p/48/1-8edge.dat | Hi-Res Circle 0.125 | [PTadmin] | history: PTadmin, Steffen
-ldraw/p/48/4-4con1.dat | Hi-Res Cone  1 x 1.0 | Niels Karsdorp [nielsk] | history: PTadmin, Philo
-ldraw/p/48/4-4con10.dat | Hi-Res Cone 10 x 1.0 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/48/4-4con11.dat | Hi-Res Cone 11 x 1.0 | Alex Taylor [anathema] | history: PTadmin
-ldraw/p/48/4-4con12.dat | Hi-Res Cone 12 x 1.0 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/48/4-4con2.dat | Hi-Res Cone  2 x 1.0 | Niels Karsdorp [nielsk] | history: PTadmin, Philo
-ldraw/p/48/4-4con39.dat | Hi-Res Cone 39 x 1.0 | Santeri Piippo [arezey] | history: PTadmin
-ldraw/p/48/4-4con4.dat | Hi-Res Cone  4 x 1.0 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/48/4-4con6.dat | Hi-Res Cone  6 x 1.0 | Massimo Maso [Sirio] | history: PTadmin
-ldraw/p/48/4-4con7.dat | Hi-Res Cone  7 x 1.0 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/48/4-4con8.dat | Hi-Res Cone  8 x 1.0 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/48/4-4cyli.dat | Hi-Res Cylinder 1.0 | Paul Easter [pneaster] | history: PTadmin, Philo
-ldraw/p/48/4-4cylo.dat | Hi-Res Cylinder Open 1.0 | Philippe Hurbain [Philo] | history: PTadmin
-ldraw/p/48/4-4disc.dat | Hi-Res Disc 1.0 | Willy Tschager [Holly-Wood] | history: PTadmin, Philo, Holly-Wood, OrionP
-ldraw/p/48/4-4edge.dat | Hi-Res Circle 1.0 | Paul Easter [pneaster] | history: PTadmin, MagFors
-ldraw/p/48/4-4ring11.dat | Hi-Res Ring 11 x 1.0 | Niels Karsdorp [nielsk] | history: PTadmin, Philo, OrionP
-ldraw/p/48/4-4ring12.dat | Hi-Res Ring 12 x 1.0 | Mark Kennedy [mkennedy] | history: PTadmin, Philo, OrionP
-ldraw/p/48/4-4ring18.dat | Hi-Res Ring 18 x 1.0 | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/5-16chrd.dat | Chord 0.3125 | Niels Karsdorp [nielsk] | history: PTadmin
-ldraw/p/5-8cyli.dat | Cylinder 0.625 | Mark Kennedy [mkennedy] | history: PTadmin, nielsk
-ldraw/p/5-8edge.dat | Circle 0.625 | Mark Kennedy [mkennedy] | history: PTadmin, Steffen
-ldraw/p/box.dat | Box 6 (six faces) | James Jessiman | history: sbliss, PTadmin
-ldraw/p/box2-11.dat | Box with 2 Faces without 11 Edges | Steffen [Steffen] | history: PTadmin
-ldraw/p/box2-5.dat | Box with 2 Faces without 5 Edges | Steffen [Steffen] | history: PTadmin
-ldraw/p/box2-7.dat | Box with  2 Faces without  7 Edges | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/box2-9.dat | Box with 2 Faces without 9 Edges | Mark Kennedy [mkennedy] | history: PTadmin
-ldraw/p/box2-9p.dat | Box with  2 Faces with  3 Parallel Edges | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/box3u10p.dat | Box with 3 Faces without 10 Parallel Edges | Owen Burgoyne [C3POwen] | history: PTadmin
-ldraw/p/box3u2p.dat | Box with 3 Faces without 2 Parallel Edges | Niels Karsdorp [nielsk] | history: PTadmin, Philo
-ldraw/p/box3u4a.dat | Box with 3 Faces without 4 Adjacent Edges | Niels Karsdorp [nielsk] | history: PTadmin
-ldraw/p/box3u5p.dat | Box with  3 Faces without  5 Edges | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/box3u6.dat | Box with  3 Faces without  6 Edges | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/box3u8p.dat | Box with 3 Faces and 4 Parallel Edges | James Jessiman | history: hafhead, PTadmin, Philo
-ldraw/p/box4-1.dat | Box with 4 Faces without 1 Edge | Tore Eriksson [Tore_Eriksson] | history: PTadmin, hafhead, Philo
-ldraw/p/box4-4a.dat | Box with  4 Faces without  4 Adjacent Edges | Willy Tschager [Holly-Wood] | history: PTadmin, hafhead, Philo, Holly-Wood, OrionP
-ldraw/p/box4t.dat | Box with 4 Adjacent Faces and All Edges | Tore Eriksson [Tore_Eriksson] | history: PTadmin, izanette
-ldraw/p/box5.dat | Box with 5 Faces and All Edges | James Jessiman | history: sbliss, PTadmin, Philo
-ldraw/p/boxjcyl4.dat | Box to Cylinder Joint 1: 4 | Philippe Hurbain [Philo] | history: PTadmin, Sirio, OrionP, GeraldLasser
-ldraw/p/empty.dat | Empty | Steffen [Steffen] | history: PTadmin, OrionP
-ldraw/p/filletp0s.dat | Fillet Plain 3 LDU Inter-Stud | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/filletp1s.dat | Fillet Plain 3 LDU to Side-Wall | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/filletp2s.dat | Fillet Plain 3 LDU to Corner-Walls | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/p/rect.dat | Rectangle | James Jessiman | history: hafhead, PTadmin, mikeheide
-ldraw/p/rect1.dat | Rectangle with 1 Edge | Chris Dee [cwdee] | history: PTadmin, mikeheide
-ldraw/p/rect2a.dat | Rectangle with 2 Adjacent Edges | Chris Dee [cwdee] | history: PTadmin, mikeheide
-ldraw/p/rect2p.dat | Rectangle with 2 Parallel Edges | Donald Sutter [technog] | history: PTadmin, mikeheide
-ldraw/p/rect3.dat | Rectangle with 3 Edges | Mark Kennedy [mkennedy] | history: PTadmin, mikeheide
-ldraw/p/st4jfil3.dat | Stud Tube Open to Fillet Standard (3LDu) Joint | Magnus Forsberg [MagFors] | history: PTadmin, MagFors, OrionP
-ldraw/p/stud.dat | Stud | James Jessiman | history: sbliss, PTadmin, Philo
-ldraw/p/stud18a.dat | Stud Tube Open Snap | Magnus Forsberg [MagFors] | history: PTadmin
-ldraw/p/stud2.dat | Stud Open | James Jessiman | history: PTadmin, sbliss, cwdee
-ldraw/p/stud2a.dat | Stud Open without Base Edges | James Jessiman | history: PTadmin, sbliss, cwdee
-ldraw/p/stud3.dat | Stud Tube Solid | James Jessiman | history: sbliss, PTadmin, Philo
-ldraw/p/stud3a.dat | Stud Tube Solid without Base Edges | James Jessiman | history: izanette, PTadmin
-ldraw/p/stud4.dat | Stud Tube Open | James Jessiman | history: PTadmin, sbliss, cwdee
-ldraw/p/stud4a.dat | Stud Tube Open without Base Edges | James Jessiman | history: PTadmin, sbliss, cwdee
-ldraw/p/stud4f4s.dat | Stud Tube Open with  4 Fillets Standard | Willy Tschager [Holly-Wood] | history: MagFors, PTadmin, Holly-Wood, OrionP
-ldraw/p/stug-1x2.dat | Stud Group  1 x  2 | Steffen [Steffen] | history: PTadmin
-ldraw/p/stug-1x3.dat | Stud Group  1 x  3 | Steffen [Steffen] | history: PTadmin
-ldraw/p/stug-1x4.dat | Stud Group  1 x  4 | Steffen [Steffen] | history: PTadmin
-ldraw/p/stug-2x1.dat | Stud Group  2 x  1 | Magnus Forsberg [MagFors] | history: PTadmin
-ldraw/p/stug-2x2.dat | Stud Group  2 x  2 | Steffen [Steffen] | history: PTadmin, Philo
-ldraw/p/stug-4x1.dat | Stud Group  4 x  1 | Magnus Forsberg [MagFors] | history: PTadmin
-ldraw/p/stug-4x4.dat | Stud Group  4 x  4 | Tore Eriksson [Tore_Eriksson] | history: Steffen, PTadmin
-ldraw/p/stug2-2x2.dat | Stud Open Group  2 x  2 | Steffen [Steffen] | history: PTadmin, Philo
-ldraw/p/stug3-1x3.dat | Stud Tube Solid Group  1 x  3 | Steffen [Steffen] | history: PTadmin
-ldraw/p/stug4-1x3.dat | Stud Tube Open Group  1 x  3 | Steffen [Steffen] | history: PTadmin
-ldraw/p/stug4-1x5.dat | Stud Tube Open Group  1 x  5 | Steffen [Steffen] | history: PTadmin
-ldraw/p/t16o1429.dat | Torus Outside  1 x 0.1429 x 0.0625 | Magnus Forsberg [MagFors] | history: PTadmin, MMR1988
-ldraw/parts/1126p01.dat | Tile  1 x  2 with Rounded Ends with Dark Bluish Grey Nostrils Pattern | Vincent Messenet [Cheenzo] | history: OrionP
-ldraw/parts/14769p0k.dat | Tile  2 x  2 Round with Eye with Metallic Light Blue Iris and Black Pupil Pattern | Philippe Hurbain [Philo] | history: PTadmin, OrionP
-ldraw/parts/15070.dat | Plate  1 x  1 with Tooth Perpendicular | Magnus Forsberg [MagFors] | history: PTadmin
-ldraw/parts/22885.dat | Brick  1 x  2 x  1.667 with Studs on 1 Side | Owen Burgoyne [C3POwen] | history: PTadmin
-ldraw/parts/2356.dat | Brick  4 x  6 | James Jessiman | history: PTadmin, theJudeAbides, OrionP
-ldraw/parts/2456.dat | Brick  2 x  6 | James Jessiman | history: PTadmin, tchang
-ldraw/parts/272.dat | Cone  4 x  4 x  3 | Niels Karsdorp [nielsk] | history: PTadmin, MagFors, OrionP
-ldraw/parts/3001.dat | Brick  2 x  4 | James Jessiman | history: PTadmin, Steffen, OrionP
-ldraw/parts/3002.dat | Brick  2 x  3 | James Jessiman | history: PTadmin, Steffen, OrionP
-ldraw/parts/3010.dat | Brick  1 x  4 | James Jessiman | history: PTadmin, hafhead, OrionP
-ldraw/parts/30144.dat | Brick  2 x  4 x  3 | Steve Bliss [sbliss] | history: PTadmin, mikeheide, MMR1988, KnightOfTarenta, OrionP
-ldraw/parts/3020.dat | Plate  2 x  4 | James Jessiman | history: PTadmin, OrionP
-ldraw/parts/3021.dat | Plate  2 x  3 | James Jessiman | history: PTadmin, OrionP
-ldraw/parts/3022.dat | Plate  2 x  2 | James Jessiman | history: PTadmin, OrionP
-ldraw/parts/3023b.dat | Plate  1 x  2 | James Jessiman | history: PTadmin, Sirio, OrionP
-ldraw/parts/3031.dat | Plate  4 x  4 | James Jessiman | history: PTadmin, OrionP
-ldraw/parts/3032.dat | Plate  4 x  6 | James Jessiman | history: PTadmin, OrionP
-ldraw/parts/3035.dat | Plate  4 x  8 | James Jessiman | history: PTadmin, guyvivan, OrionP
-ldraw/parts/33176.dat | Sphere  1.4 x  1.4 with Stud Attachment | Michael Heidemann [mikeheide] | history: mikeheide, PTadmin
-ldraw/parts/3623.dat | Plate  1 x  3 | James Jessiman | history: jriley, PTadmin, Sirio
-ldraw/parts/3766.dat | Plate  4 x  6 with Rounded Ends | Philippe Hurbain [Philo] | history: OrionP
-ldraw/parts/43711.dat | Wedge  4 x  2 Double Right | Orion Pobursky [OrionP] | history: guyvivan, PTadmin, cwdee
-ldraw/parts/43712.dat | Wedge  6 x  4 Triple Curved | Guy Vivan [guyvivan] | history: guyvivan, PTadmin
-ldraw/parts/65138.dat | Brick  4 x  4 x  0.667  with Rounded Top and Four Top Studs | Gerald Lasser [GeraldLasser] | history: OrionP
-ldraw/parts/7534.dat | Brick  1 x  2 Round Curved with Side Stud and Bar | Magnus Forsberg [MagFors] | history: OrionP
-ldraw/parts/s/1126s01.dat | ~Tile  1 x  2 with Rounded Ends without Top Surface | Magnus Forsberg [MagFors] | history: PTadmin
-ldraw/parts/s/14769s01.dat | ~Tile  2 x  2 Round with Round Underside Stud without Top Face | Max Martin Richter [MMR1988] | history: PTadmin
-ldraw/parts/s/15535s02.dat | ~Tile  2 x  2 Round with Hole - 1/4 | Max Martin Richter [MMR1988] | history: PTadmin, OrionP
-ldraw/parts/s/3001s01.dat | ~Brick  2 x  4 without Front and Back Faces | James Jessiman | history: westrate, PTadmin
-ldraw/parts/s/3002s01.dat | ~Brick  2 x  3 without Front Face | James Jessiman | history: Steffen, PTadmin
-ldraw/parts/s/3010s01.dat | ~Brick  1 x  4 without Front Face | Willy Tschager [Holly-Wood] | history: PTadmin, Holly-Wood, OrionP
-ldraw/parts/s/30144s01.dat | ~Brick  2 x  4 x  3 without Front and Back Faces | Chris Böhnke [KnightOfTarenta] | history: KnightOfTarenta, OrionP
-ldraw/parts/s/3023bs01.dat | ~Plate  1 x  2 without Front Face | Massimo Maso [Sirio] | history: PTadmin, OrionP
-ldraw/parts/s/3623s01.dat | ~Plate  1 x  3 without Front Face | Massimo Maso [Sirio] | history: PTadmin
-ldraw/parts/s/3766s01.dat | ~Plate Rounded Corner Half | Philippe Hurbain [Philo] | history: OrionP
-ldraw/parts/s/43710s01.dat | ~Slope Brick  2 x  4 Triple Left Without Stud | Orion Pobursky [OrionP] | history: guyvivan, PTadmin
-ldraw/parts/s/65138s01.dat | ~Brick  4 x  4 x  0.667 with Rounded Top and Four Top Studs - 1/8 | Gerald Lasser [GeraldLasser] | history: OrionP
+Changes: selected, coloured, assembled, rotated and converted into right-handed
+Y-up glTF. Subfiles resolved, faces triangulated, guide lines omitted, surface
+normals smoothed locally, geometry indexed and reused. A custom ABS palette
+is applied to the runtime mesh. The editable model refers to unmodified
+source parts. No endorsement is implied.
+LDraw is a trademark of the Estate of James Jessiman. LEGO is a trademark of
+the LEGO Group, which does not sponsor, authorize or endorse this work.
+
+Parts, subparts and primitives • file | work | credited author | history IDs
+p/1-16chrd.dat | Chord 0.0625 | Philippe Hurbain [Philo] | history: [PTadmin]
+p/1-16tndis.dat | Disc Negative Truncated 0.0625 | Massimo Maso [Sirio] | history: [PTadmin]
+p/1-4chrd.dat | Chord 0.25 | Max Martin Richter [MMR1988] | history: [MMR1988], [OrionP], [PTadmin]
+p/1-4cyli.dat | Cylinder 0.25 | James Jessiman | history: [PTadmin], [Philo], [sbliss]
+p/1-4cylo.dat | Cylinder Open 0.25 | Max Martin Richter [MMR1988] | history: [PTadmin]
+p/1-4cyls.dat | Cylinder Sloped 0.25 | James Jessiman | history: [PTadmin], [Philo], [sbliss]
+p/1-4cyls2.dat | Cylinder Sloped 0.25 Convex | Chris Dee [cwdee] | history: [PTadmin], [Philo], [sbliss]
+p/1-4cylse.dat | Cylinder Sloped 0.25 with Edge | Peter Blomberg [WUIt] | history: [OrionP]
+p/1-4disc.dat | Disc 0.25 | James Jessiman | history: [PTadmin], [sbliss]
+p/1-4edge.dat | Circle 0.25 | James Jessiman | history: [PTadmin], [Steffen]
+p/1-4ering.dat | Adapter Ring Triangles to Normal 0.25 | Steffen [Steffen] | history: [PTadmin]
+p/1-4ndis.dat | Disc Negative 0.25 | James Jessiman | history: [PTadmin], [Philo], [sbliss]
+p/1-4ring3.dat | Ring  3 x 0.25 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin], [Philo], [cavehop]
+p/1-4tang.dat | Disc Negative Tangent 0.25 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/1-8chrd.dat | Chord 0.125 | Orion Pobursky [OrionP] | history: [OrionP], [PTadmin]
+p/1-8cyli.dat | Cylinder 0.125 | James Jessiman | history: [PTadmin], [nielsk]
+p/1-8cylo.dat | Cylinder Open 0.125 | Tim Gould [timgould] | history: [PTadmin]
+p/1-8edge.dat | Circle 0.125 | James Jessiman | history: [PTadmin], [Steffen]
+p/1-8ring1.dat | Ring  1 x 0.125 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin], [sbliss]
+p/1-8ring18.dat | Ring 18 x 0.125 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin], [Philo], [pneaster]
+p/1-8ring19.dat | Ring 19 x 0.125 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin], [Philo], [pneaster]
+p/1-8ring3.dat | Ring  3 x 0.125 | Paul Easter [pneaster] | history: [PTadmin], [Philo]
+p/1-8ring4.dat | Ring  4 x 0.125 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/1-8ring6.dat | Ring  6 x 0.125 | Paul Easter [pneaster] | history: [PTadmin], [Philo]
+p/1-8ring8.dat | Ring  8 x 0.125 | Paul Easter [pneaster] | history: [PTadmin], [Philo]
+p/1-8sphe.dat | Sphere 0.125 | James Jessiman | history: [MagFors], [PTadmin], [hafhead], [tcobbs], {Axel Poque}, {Manfred Moolhuysen}
+p/2-4chrd.dat | Chord 0.5 | Philippe Hurbain [Philo] | history: [PTadmin]
+p/2-4cylc.dat | Cylinder Closed 0.5 | Alex Taylor [anathema] | history: [PTadmin]
+p/2-4cyli.dat | Cylinder 0.5 | James Jessiman | history: [PTadmin], [nielsk], [sbliss]
+p/2-4cylo.dat | Cylinder Open 0.5 | Max Martin Richter [MMR1988] | history: [PTadmin]
+p/2-4cyls.dat | Cylinder Sloped 0.5 | James Jessiman | history: [OrionP], [PTadmin], [Philo]
+p/2-4disc.dat | Disc 0.5 | James Jessiman | history: [PTadmin], [sbliss]
+p/2-4edge.dat | Circle 0.5 | James Jessiman | history: [PTadmin], [Steffen]
+p/2-4ering.dat | Adapter Ring Triangles to Normal 0.5 | Damien Roux [Darats] | history: [PTadmin]
+p/2-4ndis.dat | Disc Negative 0.5 | James Jessiman | history: [PTadmin], [Philo], [sbliss]
+p/2-4ring3.dat | Ring  3 x 0.5 | James Jessiman | history: [PTadmin], [Philo], [cavehop]
+p/2-8sphe.dat | Sphere 0.25 | James Jessiman | history: [PTadmin], [izanette]
+p/3-16chrd.dat | Chord 0.1875 | Niels Karsdorp [nielsk] | history: [PTadmin]
+p/3-16cyli.dat | Cylinder 0.1875 | Mark Kennedy [mkennedy] | history: [PTadmin], [nielsk]
+p/3-16cylo.dat | Cylinder Open 0.1875 | J.C. Tchang [tchang] | history: [PTadmin]
+p/3-16cys2.dat | Cylinder Sloped 0.1875 Convex | Donald Sutter [technog] | history: [PTadmin]
+p/3-16disc.dat | Disc 0.1875 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/3-16edge.dat | Circle 0.1875 | Donald Sutter [technog] | history: [PTadmin], [Steffen]
+p/3-16ering.dat | Adapter Ring Triangles to Normal 0.375 | Gerald Lasser [GeraldLasser] | history: [PTadmin]
+p/3-16tang.dat | Disc Negative Tangent 0.1875 | Massimo Maso [Sirio] | history: [PTadmin]
+p/3-4cyli.dat | Cylinder 0.75 | James Jessiman | history: [PTadmin], [nielsk], [sbliss]
+p/3-4disc.dat | Disc 0.75 | James Jessiman | history: [PTadmin], [sbliss]
+p/3-4edge.dat | Circle 0.75 | James Jessiman | history: [PTadmin], [Steffen]
+p/4-4con1.dat | Cone  1 x 1.0 | Steve Bliss [sbliss] | history: [PTadmin], [Philo], [cwdee], [sbliss]
+p/4-4con4.dat | Cone  4 x 1.0 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin], [Philo]
+p/4-4con9.dat | Cone  9 x 1.0 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin], [Philo]
+p/4-4cyli.dat | Cylinder 1.0 | James Jessiman | history: [PTadmin], [guyvivan], [sbliss]
+p/4-4cylo.dat | Cylinder Open 1.0 | Mark Kennedy [mkennedy] | history: [PTadmin]
+p/4-4cyls.dat | Cylinder Sloped 1.0 | Donald Sutter [technog] | history: [PTadmin], [Philo]
+p/4-4cylse.dat | Cylinder Sloped 1.0 with Edge | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin], [SwampKryakwa]
+p/4-4disc.dat | Disc 1.0 | James Jessiman | history: [PTadmin], [sbliss]
+p/4-4edge.dat | Circle 1.0 | James Jessiman | history: [PTadmin], [Steffen]
+p/4-4ndis.dat | Disc Negative 1.0 | James Jessiman | history: [PTadmin], [Philo], [sbliss]
+p/4-4ring1.dat | Ring  1 x 1.0 | James Jessiman | history: [BrickCaster], [PTadmin], [cwdee]
+p/4-4ring2.dat | Ring  2 x 1.0 | James Jessiman | history: [PTadmin], [cwdee], [hafhead]
+p/4-4ring3.dat | Ring  3 x 1.0 | James Jessiman | history: [PTadmin], [cwdee], [hafhead]
+p/4-4ring4.dat | Ring  4 x 1.0 | James Jessiman | history: [BrickCaster], [PTadmin], [cwdee]
+p/4-4ring5.dat | Ring  5 x 1.0 | Mark Kennedy [mkennedy] | history: [MagFors], [OrionP], [PTadmin], [Philo], [pneaster]
+p/4-4ring7.dat | Ring  7 x 1.0 | James Jessiman | history: [PTadmin], [cwdee], [hafhead]
+p/4-8sphe.dat | Sphere 0.5 | James Jessiman | history: [PTadmin], [izanette]
+p/48/1-12chrd.dat | Hi-Res Chord 0.0833 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/48/1-12cyli.dat | Hi-Res Cylinder 0.0833 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/48/1-12cylo.dat | Hi-Res Cylinder Open 0.0833 | Max Martin Richter [MMR1988] | history: [PTadmin]
+p/48/1-12edge.dat | Hi-Res Circle 0.0833 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/48/1-12ring19.dat | Hi-Res Ring 19 x 0.0833 | Philippe Hurbain [Philo] | history: [PTadmin]
+p/48/1-48chrd.dat | Hi-Res Chord 0.0208 | N. W. Perry [Plastikean] | history: [OrionP]
+p/48/1-48edge.dat | Hi-Res Circle 0.02083 | Alex Taylor [anathema] | history: [PTadmin]
+p/48/1-48ring9.dat | Hi-Res Ring  9 x 0.0208 | Alex Taylor [anathema] | history: [OrionP], [PTadmin]
+p/48/1-4chrd.dat | Hi-Res Chord 0.25 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [MMR1988], [OrionP], [PTadmin]
+p/48/1-4con1.dat | Hi-Res Cone  1 x 0.25 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin], [Philo]
+p/48/1-4cyli.dat | Hi-Res Cylinder 0.25 | Magnus Forsberg [MagFors] | history: [MagFors], [OrionP], [PTadmin], [guyvivan], [hafhead]
+p/48/1-4edge.dat | Hi-Res Circle 0.25 | Magnus Forsberg [MagFors] | history: [MagFors], [OrionP], [PTadmin], [mikeheide]
+p/48/1-4ring37.dat | Hi-Res Ring 37 x 0.25 | Alex Taylor [anathema] | history: [OrionP], [PTadmin]
+p/48/1-8chrd.dat | Hi-Res Chord 0.125 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/48/1-8cyli.dat | Hi-Res Cylinder 0.125 | Steve Bliss [sbliss] | history: [PTadmin], [sbliss]
+p/48/1-8edge.dat | Hi-Res Circle 0.125 | [PTadmin] | history: [PTadmin], [Steffen]
+p/48/1-8ring1.dat | Hi-Res Ring  1 x 0.125 | Alex Taylor [anathema] | history: [PTadmin]
+p/48/1-8ring2.dat | Hi-Res Ring  2 x 0.125 | Magnus Forsberg [MagFors] | history: [PTadmin]
+p/48/1-8ring4.dat | Hi-Res Ring  4 x 0.125 | Alex Taylor [anathema] | history: [PTadmin]
+p/48/1-8ring5.dat | Hi-Res Ring  5 x 0.125 | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/48/1-8ring7.dat | Hi-Res Ring  7 x 0.125 | Alex Taylor [anathema] | history: [PTadmin]
+p/48/4-4aring.dat | Adapter Ring Hi-Res to Normal 1.0 | Philippe Hurbain [Philo] | history: [PTadmin]
+p/5-16chrd.dat | Chord 0.3125 | Niels Karsdorp [nielsk] | history: [PTadmin]
+p/5-16cyli.dat | Cylinder 0.3125 | Philippe Hurbain [Philo] | history: [PTadmin]
+p/5-16cylo.dat | Cylinder Open 0.3125 | Max Martin Richter [MMR1988] | history: [PTadmin]
+p/5-16edge.dat | Circle 0.3125 | Philippe Hurbain [Philo] | history: [PTadmin]
+p/8/3-8chrd.dat | Lo-Res Chord 0.375 | Philippe Hurbain [Philo] | history: [PTadmin]
+p/8/3-8cyli.dat | Lo-Res Cylinder 0.375 | Philippe Hurbain [Philo] | history: [PTadmin]
+p/8/3-8cylo.dat | Lo-Res Cylinder Open 0.375 | Philippe Hurbain [Philo] | history: [PTadmin]
+p/8/3-8edge.dat | Lo-Res Circle 0.375 | Philippe Hurbain [Philo] | history: [PTadmin]
+p/axl5ho10.dat | Technic Axle Hole Rounded Tooth Surface | Magnus Forsberg [MagFors] | history: [PTadmin]
+p/axl5hol8.dat | Technic Axle Hole Rounded Perimeter | Magnus Forsberg [MagFors] | history: [PTadmin]
+p/axl5hol9.dat | Technic Axle Hole Rounded Tooth Outer Edges | Magnus Forsberg [MagFors] | history: [PTadmin]
+p/axlehol2.dat | Technic Axle Hole Side Edges | James Jessiman | history: [MagFors], [OrionP], [PTadmin]
+p/axlehol3.dat | Technic Axle Hole Tooth Outer Edges | James Jessiman | history: [MagFors], [OrionP], [PTadmin]
+p/axlehole.dat | Technic Axle Hole Closed | James Jessiman | history: [MagFors], [OrionP], [PTadmin], [Sirio], [guyvivan], [sbliss]
+p/box.dat | Box 6 (six faces) | James Jessiman | history: [PTadmin], [sbliss]
+p/box2-5.dat | Box with 2 Faces without 5 Edges | Steffen [Steffen] | history: [PTadmin]
+p/box2-7.dat | Box with  2 Faces without  7 Edges | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/box2-9.dat | Box with 2 Faces without 9 Edges | Mark Kennedy [mkennedy] | history: [PTadmin]
+p/box3u10p.dat | Box with 3 Faces without 10 Parallel Edges | Owen Burgoyne [C3POwen] | history: [PTadmin]
+p/box3u2p.dat | Box with 3 Faces without 2 Parallel Edges | Niels Karsdorp [nielsk] | history: [PTadmin], [Philo]
+p/box3u4a.dat | Box with 3 Faces without 4 Adjacent Edges | Niels Karsdorp [nielsk] | history: [PTadmin]
+p/box3u4p.dat | Box with  3 Faces without  4 Parallel Edges | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/box3u5p.dat | Box with  3 Faces without  5 Edges | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/box3u6.dat | Box with  3 Faces without  6 Edges | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/box3u8p.dat | Box with 3 Faces and 4 Parallel Edges | James Jessiman | history: [PTadmin], [Philo], [hafhead]
+p/box4-1.dat | Box with 4 Faces without 1 Edge | Tore Eriksson [Tore_Eriksson] | history: [PTadmin], [Philo], [hafhead]
+p/box4-2p.dat | Box with  4 Faces without  2 Parallel Edges | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/box4-4a.dat | Box with  4 Faces without  4 Adjacent Edges | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin], [Philo], [hafhead]
+p/box4-7a.dat | Box with  4 Faces without  7 Adjacent Edges | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin], [Philo], [hafhead]
+p/box4.dat | Box with 4 Faces (2 Parallel Pairs) and All Edges | James Jessiman | history: [PTadmin], [Philo], [sbliss]
+p/box4o4a.dat | Box with 4 Faces (2 Parallel Pairs) without Bottom Edges | Donald Sutter [technog] | history: [PTadmin], [Philo]
+p/box4t.dat | Box with 4 Adjacent Faces and All Edges | Tore Eriksson [Tore_Eriksson] | history: [PTadmin], [izanette]
+p/box5-1.dat | Box with 5 Faces without 1 Edge | J.C. Tchang [tchang] | history: [PTadmin]
+p/box5.dat | Box with 5 Faces and All Edges | James Jessiman | history: [PTadmin], [Philo], [sbliss]
+p/empty.dat | Empty | Steffen [Steffen] | history: [OrionP], [PTadmin]
+p/filletp0s.dat | Fillet Plain 3 LDU Inter-Stud | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/filletp1s.dat | Fillet Plain 3 LDU to Side-Wall | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/filletp2s.dat | Fillet Plain 3 LDU to Corner-Walls | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [OrionP], [PTadmin]
+p/rect.dat | Rectangle | James Jessiman | history: [PTadmin], [hafhead], [mikeheide]
+p/rect1.dat | Rectangle with 1 Edge | Chris Dee [cwdee] | history: [PTadmin], [mikeheide]
+p/rect2a.dat | Rectangle with 2 Adjacent Edges | Chris Dee [cwdee] | history: [PTadmin], [mikeheide]
+p/rect2p.dat | Rectangle with 2 Parallel Edges | Donald Sutter [technog] | history: [PTadmin], [mikeheide]
+p/rect3.dat | Rectangle with 3 Edges | Mark Kennedy [mkennedy] | history: [PTadmin], [mikeheide]
+p/recte3.dat | Rectangle Empty with 3 Edges | Steffen [Steffen] | history: [PTadmin]
+p/recte4.dat | Rectangle Empty with 4 Edges | Steffen [Steffen] | history: [PTadmin]
+p/st4jfil3.dat | Stud Tube Open to Fillet Standard (3LDu) Joint | Magnus Forsberg [MagFors] | history: [MagFors], [OrionP], [PTadmin]
+p/stud.dat | Stud | James Jessiman | history: [PTadmin], [Philo], [sbliss]
+p/stud10.dat | Stud Truncated Laterally Curved 40D for Round  2 x  2 Parts | Orion Pobursky [OrionP] | history: [MagFors], [PTadmin], [Philo], [Steffen]
+p/stud18a.dat | Stud Tube Open Snap | Magnus Forsberg [MagFors] | history: [PTadmin]
+p/stud2.dat | Stud Open | James Jessiman | history: [PTadmin], [cwdee], [sbliss]
+p/stud23d.dat | Stud Tube Open Square without Bottom Face and Edges | Steffen [Steffen] | history: [PTadmin]
+p/stud2a.dat | Stud Open without Base Edges | James Jessiman | history: [PTadmin], [cwdee], [sbliss]
+p/stud3.dat | Stud Tube Solid | James Jessiman | history: [PTadmin], [Philo], [sbliss]
+p/stud3a.dat | Stud Tube Solid without Base Edges | James Jessiman | history: [PTadmin], [izanette]
+p/stud4.dat | Stud Tube Open | James Jessiman | history: [PTadmin], [cwdee], [sbliss]
+p/stud4a.dat | Stud Tube Open without Base Edges | James Jessiman | history: [PTadmin], [cwdee], [sbliss]
+p/stud4f4s.dat | Stud Tube Open with  4 Fillets Standard | Willy Tschager [Holly-Wood] | history: [Holly-Wood], [MagFors], [OrionP], [PTadmin]
+p/stug-1x2.dat | Stud Group  1 x  2 | Steffen [Steffen] | history: [PTadmin]
+p/stug-2x1.dat | Stud Group  2 x  1 | Magnus Forsberg [MagFors] | history: [PTadmin]
+p/stug-2x2.dat | Stud Group  2 x  2 | Steffen [Steffen] | history: [PTadmin], [Philo]
+p/stug-4x1.dat | Stud Group  4 x  1 | Magnus Forsberg [MagFors] | history: [PTadmin]
+p/stug-4x4.dat | Stud Group  4 x  4 | Tore Eriksson [Tore_Eriksson] | history: [PTadmin], [Steffen]
+p/stug10-2x2.dat | Stud Group Truncated Laterally Curved 40D for Round 2 x 2 Parts | Magnus Forsberg [MagFors] | history: [PTadmin]
+p/stug2-2x2.dat | Stud Open Group  2 x  2 | Steffen [Steffen] | history: [PTadmin], [Philo]
+p/stug4-1x5.dat | Stud Tube Open Group  1 x  5 | Steffen [Steffen] | history: [PTadmin]
+p/t16o1429.dat | Torus Outside  1 x 0.1429 x 0.0625 | Magnus Forsberg [MagFors] | history: [MMR1988], [PTadmin]
+p/tri3a4.dat | Triangular Prism with 3 Adjacent Faces without 4 Edges | Magnus Forsberg [MagFors] | history: [PTadmin]
+parts/11211.dat | Brick  1 x  2 with Two Studs on One Side | Magnus Forsberg [MagFors] | history: [PTadmin]
+parts/14769p0k.dat | Tile  2 x  2 Round with Eye with Metallic Light Blue Iris and Black Pupil Pattern | Philippe Hurbain [Philo] | history: [OrionP], [PTadmin]
+parts/15070.dat | Plate  1 x  1 with Tooth Perpendicular | Magnus Forsberg [MagFors] | history: [PTadmin]
+parts/1762.dat | Slope Brick 31  2 x  2 Double, Curved | Gerald Lasser [GeraldLasser] | history: [OrionP]
+parts/22885.dat | Brick  1 x  2 x  1.667 with Studs on 1 Side | Owen Burgoyne [C3POwen] | history: [PTadmin]
+parts/2356.dat | Brick  4 x  6 | James Jessiman | history: [OrionP], [PTadmin], [theJudeAbides]
+parts/3002.dat | Brick  2 x  3 | James Jessiman | history: [OrionP], [PTadmin], [Steffen], {Kyle J. Mcdonald}
+parts/3020.dat | Plate  2 x  4 | James Jessiman | history: [OrionP], [PTadmin], {Kyle J. Mcdonald}
+parts/3031.dat | Plate  4 x  4 | James Jessiman | history: [OrionP], [PTadmin], {Kyle J. Mcdonald}
+parts/3032.dat | Plate  4 x  6 | James Jessiman | history: [OrionP], [PTadmin], {Kyle J. Mcdonald}
+parts/3035.dat | Plate  4 x  8 | James Jessiman | history: [OrionP], [PTadmin], [guyvivan]
+parts/3037.dat | Slope Brick 45  2 x  4 | James Jessiman | history: [OrionP], [PTadmin], [izanette]
+parts/3069b.dat | Tile  1 x  2 with Groove | Santeri Piippo [arezey] | history: [PTadmin]
+parts/33176.dat | Sphere  1.4 x  1.4 with Stud Attachment | Michael Heidemann [mikeheide] | history: [PTadmin], [mikeheide], {LEGO Digital Designer}
+parts/35464.dat | Slope Brick 45  1 x  1 Double | Philippe Hurbain [Philo] | history: [PTadmin]
+parts/37352.dat | Brick  1 x  2 with Curved Top | Magnus Forsberg [MagFors] | history: [OrionP], [PTadmin], [Philo]
+parts/3766.dat | Plate  4 x  6 with Rounded Ends | Philippe Hurbain [Philo] | history: [OrionP]
+parts/3937.dat | Hinge  1 x  2 Base | James Jessiman | history: [MagFors], [PTadmin], [jriley], [mkennedy]
+parts/3942c.dat | Cone  2 x  2 x  2 with Hollow Stud Open | Michael Heidemann [mikeheide] | history: [OrionP], [PTadmin]
+parts/3943b.dat | Cone  4 x  4 x  2 with Axlehole | James Jessiman | history: [GeraldLasser], [MagFors], [PTadmin], [westrate]
+parts/43712.dat | Wedge  6 x  4 Triple Curved | Guy Vivan [guyvivan] | history: [PTadmin], [guyvivan]
+parts/5854.dat | Brick  2 x  2 x  1 with Curved Top | Gerald Lasser [GeraldLasser] | history: [GeraldLasser], [OrionP]
+parts/6134.dat | Hinge  2 x  2 Top | Chris Böhnke [KnightOfTarenta] | history: [KnightOfTarenta], [OrionP], [PTadmin], [guyvivan]
+parts/7126.dat | Brick  1 x  1 with Curved Top | Gerald Lasser [GeraldLasser] | history: [OrionP]
+parts/85861.dat | Plate  1 x  1 Round with Open Stud | Magnus Forsberg [MagFors] | history: [OrionP], [PTadmin]
+parts/87081.dat | Brick  4 x  4 Round with Pinhole and Snapstud | Magnus Forsberg [MagFors] | history: [PTadmin]
+parts/93604.dat | Slope Brick Curved  3 x  4 x  0.667 Rounded | Magnus Forsberg [MagFors] | history: [PTadmin]
+parts/s/14769s01.dat | ~Tile  2 x  2 Round with Round Underside Stud without Top Face | Max Martin Richter [MMR1988] | history: [PTadmin]
+parts/s/15535s02.dat | ~Tile  2 x  2 Round with Hole - 1/4 | Max Martin Richter [MMR1988] | history: [OrionP], [PTadmin]
+parts/s/1762s01.dat | ~Slope Brick 31  2 x  2 Double, Curved - Half | Gerald Lasser [GeraldLasser] | history: [OrionP]
+parts/s/3002s01.dat | ~Brick  2 x  3 without Front Face | James Jessiman | history: [PTadmin], [Steffen], {unknown}
+parts/s/3037s01.dat | ~Slope Brick 45  2 x  4 Without Front Face | Orion Pobursky [OrionP] | history: [PTadmin]
+parts/s/3069bs01.dat | ~Tile  1 x  2 with Groove without Top Face | Santeri Piippo [arezey] | history: [PTadmin]
+parts/s/37352s01.dat | ~Brick  1 x  2 with Curved Top without Understud without Face | Philippe Hurbain [Philo] | history: [OrionP], [Philo]
+parts/s/3766s01.dat | ~Plate Rounded Corner Half | Philippe Hurbain [Philo] | history: [OrionP]
+parts/s/3938s01.dat | ~Hinge  1 x  2 Top - Hinge Half | Chris Böhnke [KnightOfTarenta] | history: [KnightOfTarenta], [OrionP]
+parts/s/3943s01.dat | ~Cone  4 x  4 x  2 - Inside Quarter | Magnus Forsberg [MagFors] | history: [OrionP], [PTadmin]
+parts/s/5854s01.dat | ~Brick  2 x  2 x  1 with Curved Top without Patternable Surfaces | Gerald Lasser [GeraldLasser] | history: [OrionP]
+parts/s/5854s02.dat | ~Brick  2 x  2 x  1 with Curved Top - Curved Cavity | Gerald Lasser [GeraldLasser] | history: [OrionP]
+parts/s/5854s03.dat | ~Brick  2 x  2 x  1 with Curved Top - Understud with Fillet | Gerald Lasser [GeraldLasser] | history: [OrionP]
+parts/s/7126s01.dat | ~Brick  1 x  1 with Curved Top without Patternable Surfaces | Gerald Lasser [GeraldLasser] | history: [OrionP]
+parts/s/87081s01.dat | ~Brick  4 x  4 Round - 1/8 | Magnus Forsberg [MagFors] | history: [OrionP], [PTadmin]
+parts/s/93604s01.dat | ~Slope Brick Curved  3 x  4 x  0.667 Rounded without Top Surface | Magnus Forsberg [MagFors] | history: [PTadmin]
+parts/s/93604s02.dat | ~Slope Brick Curved  3 x  4 x  0.667 Rounded Half | Magnus Forsberg [MagFors] | history: [PTadmin]
 
 
 @fontsource-variable/nunito
